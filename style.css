@@ -1,0 +1,65 @@
+#headerimage {
+    width: 444px;
+    height: 356px ;
+}
+#imgbackground{
+    background-color: #F8F9FA;
+}
+
+#blackcol{
+    color: black;
+    
+}
+#purplecol{
+    color: #6851FF;
+}
+#bodycol{
+    background-color:#FDFDFF ;
+}
+li{
+    color: black;
+}
+#carpink{
+    background-color: pink;
+
+}
+#sections{
+    background-color: #F8F9FA;
+}
+#whitebox{
+    display: flex;
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 2px 2px 2px 2px;
+
+}
+
+.footer{
+    background-color: #6851FF;
+    color: white;
+}
+
+#pink{
+    background-color: #FBCFE8;
+}
+#browncard{
+    background-color: #FED7AA;
+}
+#bluecard{
+    background-color: #BFDBFE;
+}
+#yellowcard{
+    background-color: #FEF08A;
+}
+#purplecard{
+    background-color: #E9D5FF;
+}
+#mainimg{
+    width: 95%;
+    height:356px ;
+}
+@media (min-width:350px) {
+
+    
+}
+
